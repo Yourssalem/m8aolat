@@ -1,0 +1,29 @@
+{
+    "name": "مؤسسة خبرة التصاميم للمقاولات العامة",
+    "short_name": "خبرة التصاميم",
+    "description": "خيارك الأمثل في البناء والصيانة وإدارة المشاريع. نقدم جودة عالية وأسعار تنافسية.",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#0d1117",
+    "theme_color": "#be9c67",
+    "orientation": "portrait-primary",
+    "lang": "ar",
+    "dir": "rtl",
+    "scope": "/",
+    "icons": [
+        {
+            "src": "/assets/logo.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "/assets/logo.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any maskable"
+        }
+    ],
+    "categories": ["business", "construction"],
+    "screenshots": []
+}
